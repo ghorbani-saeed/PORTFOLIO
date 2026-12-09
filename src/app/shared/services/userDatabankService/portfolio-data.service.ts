@@ -72,11 +72,11 @@ export class PortfolioDataService {
         liveUrl: 'https://ghorbani-saeed.github.io/el-polo-loco/',
       },
       {
-        title: 'Pokedex',
-        previewImg: '/assets/img/projects-photos/pokedex.jpeg',
-        langKey: 'PORTFOLIO.PROJECTS.POKEDEX.DESCRIPTION',
-        repoUrl: 'https://github.com/ghorbani-saeed/Pokedex',
-        liveUrl: 'https://ghorbani-saeed.github.io/Pokedex/',
+        title: 'Join',
+        previewImg: '/assets/img/projects-photos/join.png',
+        langKey: 'PORTFOLIO.PROJECTS.JOIN.DESCRIPTION',
+        repoUrl: 'https://github.com/ghorbani-saeed/saeed-portfolio-join-demo',
+        liveUrl: 'https://ghorbani-saeed.github.io/saeed-portfolio-join-demo/',
       },
     ];
   }
