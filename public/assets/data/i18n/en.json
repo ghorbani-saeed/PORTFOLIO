@@ -121,16 +121,16 @@
     "SEPARATOR_ARIA": "Go to contact section",
     "LIST": {
       "USER_1": {
-        "ROLE": "Team Partner",
-        "TEXT": "Saeed has a real knack for cleanly transforming complex design concepts into responsive, high-performance Angular components. Communication was completely seamless, and he always proactively suggested clever solutions whenever project challenges arose. A fantastic team player!"
+        "ROLE": "FRONTEND ENGINEER / TEAM PARTNER",
+        "TEXT": "Saeed is someone who consistently approaches his tasks in a structured way and communicates openly and clearly. His ideas and technical understanding noticeably enriched our shared project, and I benefited greatly from his expertise in day-to-day teamwork. I especially appreciate his reliable work ethic, his calm manner when handling complex problems, and the pleasant collaboration. I would gladly work with him again anytime."
       },
       "USER_2": {
-        "ROLE": "Client",
-        "TEXT": "Saeed did an excellent job designing my portfolio. He was highly motivated, met every deadline, and was incredibly patient with my requested changes. His creativity, attention to detail, and collaborative attitude made the process seamless. I highly recommend him as a reliable and talented professional."
+        "ROLE": "CLIENT / MATERIALS DATA SCIENTIST",
+        "TEXT": "Saeed did an outstanding job designing my portfolio. He was highly motivated, met all deadlines, and was remarkably patient with my revision requests. His creativity, attention to detail, and collaborative attitude made the entire process smooth. I warmly recommend him as a reliable and talented professional."
       },
       "USER_3": {
-        "ROLE": "Frontend Engineer",
-        "TEXT": "From the very first minute, our collaboration was defined by a high level of professionalism. Saeed thinks outside the box and places great value on clean, maintainable TypeScript code. The partnership was a complete success, and I would happily start another project with him anytime."
+        "ROLE": "FRONTEND ENGINEER / TEAM PARTNER",
+        "TEXT": "During our Join project, Saeed translated complex concepts cleanly, accurately, and reliably into responsive features. He always kept an overview of the codebase and contributed practical improvement ideas to the team. His strong communication, well-thought-out solutions, and team spirit made working together very enjoyable. A highly committed and dependable teammate whom I can recommend anytime!”"
       }
     }
   },

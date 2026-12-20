@@ -95,17 +95,17 @@ export class PortfolioDataService {
   private prepareTestimonials(): void {
     this.clientQuotes = [
       {
-        authorName: 'Miško Hevery (: Erfinder von AngularJS ',
+        authorName: 'Jan Boecker',
         translationRoleKey: 'REFERENCES.LIST.USER_1.ROLE',
         translationTextKey: 'REFERENCES.LIST.USER_1.TEXT',
       },
       {
-        authorName: 'Prof. R.bashiri Materials Data Scientist ',
+        authorName: 'Prof. R.bashiri ',
         translationRoleKey: 'REFERENCES.LIST.USER_2.ROLE',
         translationTextKey: 'REFERENCES.LIST.USER_2.TEXT',
       },
       {
-        authorName: 'Pierre Omidyar (: Gründer von eBay',
+        authorName: 'Cem Eren Ölmez',
         translationRoleKey: 'REFERENCES.LIST.USER_3.ROLE',
         translationTextKey: 'REFERENCES.LIST.USER_3.TEXT',
       },

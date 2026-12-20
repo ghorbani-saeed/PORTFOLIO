@@ -121,16 +121,16 @@
     "SEPARATOR_ARIA": "Zum Kontaktbereich",
     "LIST": {
       "USER_1": {
-        "ROLE": "Team-Partnerin",
-        "TEXT": "Saeed hat ein echtes Händchen dafür, komplexe Design-Konzepte sauber in responsive und performante Angular-Komponenten zu verwandeln. Die Kommunikation lief absolut reibungslos, und er hat bei Herausforderungen im Projekt immer direkt proaktiv clevere Lösungen vorgeschlagen. Ein fantastischer Teamplayer!"
+        "ROLE": "Frontend Engienieur / Team Partner",
+        "TEXT": "Saeed ist jemand, der an seinen Aufgaben stets strukturiert arbeitet und offen sowie klar kommuniziert. Seine Ideen und sein technisches Verständnis haben unser gemeinsames Projekt spürbar bereichert, und von seinem Fachwissen konnte ich im Teamalltag sehr profitieren. Besonders schätze ich seine zuverlässige Arbeitsweise, seine ruhige Art bei komplexen Problemen und die angenehme Zusammenarbeit. Ich würde jederzeit sehr gerne wieder mit ihm zusammenarbeiten."
       },
       "USER_2": {
-        "ROLE": "Kunde",
+        "ROLE": "Kunde / Materials Data Scientist",
         "TEXT": "Saeed hat bei der Gestaltung meines Portfolios hervorragende Arbeit geleistet. Er war hochmotiviert, hat alle Fristen eingehalten und war unglaublich geduldig bei meinen Änderungswünschen. Seine Kreativität, seine Liebe zum Detail und seine kooperative Art haben den gesamten Prozess reibungslos gestaltet. Ich kann ihn als zuverlässigen und talentierten Profi wärmstens empfehlen."
       },
       "USER_3": {
-        "ROLE": "Frontend-Entwickler",
-        "TEXT": "Von der ersten Minute an war die Kooperation von hoher Professionalität geprägt. Saeed denkt über den Tellerrand hinaus und legt großen Wert auf sauberen, wartbaren TypeScript-Code. Die Zusammenarbeit war ein voller Erfolg, und ich würde jederzeit wieder ein Projekt mit ihm starten."
+        "ROLE": "Frontend Engienieur / Team Partner",
+        "TEXT": "Während unseres Join-Projekts hat Saeed komplexe Konzepte sauber, präzise und zuverlässig in responsive Funktionen umgesetzt. Dabei behielt er stets den Überblick über den Code und brachte sinnvolle Verbesserungsvorschläge in das Team ein. Seine hervorragende Kommunikation, durchdachte Lösungsansätze und sein starker Teamgeist machten die Zusammenarbeit sehr angenehm. Ein äußerst engagierter und zuverlässiger Teamkollege, den ich jederzeit empfehlen kann!"
       }
     }
   },
