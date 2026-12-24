@@ -76,7 +76,7 @@ export class PortfolioDataService {
         previewImg: '/assets/img/projects-photos/join.png',
         langKey: 'PORTFOLIO.PROJECTS.JOIN.DESCRIPTION',
         repoUrl: 'https://github.com/ghorbani-saeed/saeed-portfolio-join-demo',
-        liveUrl: 'https://ghorbani-saeed.github.io/saeed-portfolio-join-demo/',
+        liveUrl: 'https://saeed-ghorbani.de/join-demo/',
       },
     ];
   }
