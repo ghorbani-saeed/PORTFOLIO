@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { DomSanitizer, SafeUrl } from '@angular/platform-browser'; 
+import { DomSanitizer, SafeUrl } from '@angular/platform-browser';
 
 export interface SkillDefinition {
   title: string;
@@ -30,9 +30,9 @@ export interface Recommendation {
 }
 
 /**
- * Central service to manage and provide static portfolio data 
+ * Central service to manage and provide static portfolio data
  * such as project showcases, skill sets, and user profile details.
-*/
+ */
 @Injectable({
   providedIn: 'root',
 })
